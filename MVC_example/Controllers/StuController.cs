@@ -20,7 +20,7 @@ namespace MVC_example.Controllers
         [HttpPost]
         public ActionResult Index(Student s)
         {
-            return View("Details", s);
+            return View("Index_", s);
         }
     }
 }

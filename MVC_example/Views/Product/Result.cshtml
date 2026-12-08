@@ -1,0 +1,11 @@
+﻿@model MVC_example.Models.Product
+
+@using (Html.BeginForm())
+{
+    <p>Product: @Model.ProductName</p>
+    <p>Quantity: @Model.Quantity</p>
+    <p>Unit Price: ₹@Model.PricePerItem</p>
+    <p><b>Total Cost: ₹@Model.TotalCost</b></p>
+
+    @Html.ActionLink("Calculate Again", "Index");
+}
