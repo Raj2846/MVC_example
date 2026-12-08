@@ -1,0 +1,36 @@
+﻿@model MVC_example.Models.Student
+
+<h2>Student Information</h2>
+
+@using (Html.BeginForm())
+{
+    <p>
+        Student ID:
+        @Html.TextBoxFor(m => m.StudentId)
+    </p>
+
+    <p>
+        Student Name:
+        @Html.TextBoxFor(m => m.StudentName)
+    </p>
+
+    <p>
+        Age:
+        @Html.TextBoxFor(m => m.Age)
+    </p>
+
+    <p>
+        Gender:
+        @Html.RadioButtonFor(m => m.Gender, "Male") Male
+        @Html.RadioButtonFor(m => m.Gender, "Female") Female
+        @Html.RadioButtonFor(m => m.Gender, "Other") Other
+    </p>
+
+    <p>
+        Course:
+        @Html.DropDownListFor(m => m.Course,
+            new SelectList(new[] { "BCA", "BBA", "B.Sc IT", "B.Com" }))
+    </p>
+
+    <input type="submit" value="Submit" />
+}

@@ -1,0 +1,11 @@
+﻿@model MVC_example.Models.Student
+
+<h2>Student Details</h2>
+
+<p>Student ID: @Model.StudentId</p>
+<p>Name: @Model.StudentName</p>
+<p>Age: @Model.Age</p>
+<p>Gender: @Model.Gender</p>
+<p>Course: @Model.Course</p>
+
+@Html.ActionLink("Enter Another Student", "Index")
